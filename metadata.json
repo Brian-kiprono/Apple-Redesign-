@@ -1,0 +1,6 @@
+{
+  "name": "Apple",
+  "description": "Redesigned Apple showcase featuring interactive 3D studio hardware models, exploded engineering views, and full product configurators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
